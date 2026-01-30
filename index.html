@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chama Vegetable | Fresh & Organic</title>
+    <meta name="description"
+        content="Premium fresh vegetables delivered to your doorstep. Chama Vegetable - Freshness you can taste.">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header class="header">
+        <nav class="navbar container">
+            <a href="#" class="logo">Chama <span class="highlight">Vegetable</span></a>
+            <ul class="nav-links">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="shop.html">Shop</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="header-icons">
+                <div class="search-icon"><i class="fas fa-search"></i></div>
+                <div class="cart-icon">
+                    <i class="fas fa-shopping-basket"></i>
+                    <span class="cart-count">0</span>
+                </div>
+                <div class="menu-toggle"><i class="fas fa-bars"></i></div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content container">
+            <h1 class="hero-title fade-up">Nature's Best <br> <span class="text-gradient">Freshly Picked</span></h1>
+            <p class="hero-subtitle fade-up delay-1">Premium organic vegetables strictly from local farmers directly to
+                your kitchen. Experience the true taste of freshness.</p>
+            <div class="hero-buttons fade-up delay-2">
+                <a href="shop.html" class="btn btn-primary">Shop Fresh <i class="fas fa-arrow-right"></i></a>
+                <a href="about.html" class="btn btn-secondary">Learn More</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features container">
+        <div class="feature-card fade-in">
+            <div class="icon-box">
+                <i class="fas fa-leaf"></i>
+            </div>
+            <h3>100% Organic</h3>
+            <p>Grown without harmful chemicals. Pure, natural, and healthy for your family.</p>
+        </div>
+        <div class="feature-card fade-in delay-1">
+            <div class="icon-box">
+                <i class="fas fa-shipping-fast"></i>
+            </div>
+            <h3>Fast Delivery</h3>
+            <p>Order today, cook tonight. We ensure rapid delivery to maintain freshness.</p>
+        </div>
+        <div class="feature-card fade-in delay-2">
+            <div class="icon-box">
+                <i class="fas fa-award"></i>
+            </div>
+            <h3>Premium Quality</h3>
+            <p>Hand-picked vegetables ensuring only the best produce reaches your hands.</p>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section id="products" class="products">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Our <span class="highlight">Harvest</span></h2>
+                <p>Freshly stocked daily. Pick your favorites.</p>
+            </div>
+
+            <div class="product-grid">
+                <!-- Product 1 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <div class="badge">Fresh</div>
+                        <img src="https://images.unsplash.com/photo-1582515004352-2724520dcba3?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                            alt="Carrots">
+                        <div class="overlay-actions">
+                            <button class="action-btn"><i class="fas fa-heart"></i></button>
+                            <button class="action-btn"><i class="fas fa-eye"></i></button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <div class="rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                        </div>
+                        <h3>Organic Carrots</h3>
+                        <div class="price-row">
+                            <span class="price">Rs. 450/kg</span>
+                            <button class="add-cart-btn" data-id="1">Add <i class="fas fa-plus"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 2 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1592924357228-91a4daadcfea?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                            alt="Tomatoes">
+                        <div class="overlay-actions">
+                            <button class="action-btn"><i class="fas fa-heart"></i></button>
+                            <button class="action-btn"><i class="fas fa-eye"></i></button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <div class="rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <h3>Fresh Tomatoes</h3>
+                        <div class="price-row">
+                            <span class="price">Rs. 320/kg</span>
+                            <button class="add-cart-btn" data-id="2">Add <i class="fas fa-plus"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 3 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <div class="badge">-10%</div>
+                        <img src="https://images.unsplash.com/photo-1524593166156-311f36f242a8?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                            alt="Broccoli">
+                        <div class="overlay-actions">
+                            <button class="action-btn"><i class="fas fa-heart"></i></button>
+                            <button class="action-btn"><i class="fas fa-eye"></i></button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <div class="rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="far fa-star"></i>
+                        </div>
+                        <h3>Green Broccoli</h3>
+                        <div class="price-row">
+                            <span class="price"><span class="old-price">Rs. 900</span> Rs. 810/kg</span>
+                            <button class="add-cart-btn" data-id="3">Add <i class="fas fa-plus"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 4 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1620218765470-7561a067332d?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                            alt="Spinach">
+                        <div class="overlay-actions">
+                            <button class="action-btn"><i class="fas fa-heart"></i></button>
+                            <button class="action-btn"><i class="fas fa-eye"></i></button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <div class="rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <h3>Fresh Spinach</h3>
+                        <div class="price-row">
+                            <span class="price">Rs. 150/bunch</span>
+                            <button class="add-cart-btn" data-id="4">Add <i class="fas fa-plus"></i></button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="view-all-container">
+                <a href="shop.html" class="btn btn-outline">View All Products</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Promo Section -->
+    <section class="promo">
+        <div class="container promo-content">
+            <div class="promo-text">
+                <h2>Join the <span class="highlight">Green Revolution</span></h2>
+                <p>Subscribe to our weekly box and get 20% off your first order.</p>
+                <form class="subscribe-form">
+                    <input type="email" placeholder="Enter your email...">
+                    <button type="submit" class="btn btn-primary">Subscribe</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3>Chama <span class="highlight">Vegetable</span></h3>
+                    <p>Bringing the farm directly to your table. Fresh, organic, and delicious.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#products">Shop</a></li>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Contact Us</h4>
+                    <ul>
+                        <li><i class="fas fa-map-marker-alt"></i> 123 Green Street, Colombo</li>
+                        <li><i class="fas fa-phone"></i> +94 77 123 4567</li>
+                        <li><i class="fas fa-envelope"></i> hello@chamaveg.com</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Chama Vegetable. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
